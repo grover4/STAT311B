@@ -1,0 +1,151 @@
+code,theme,name,price,rating,pieces
+10255,collector,Assembly Square,299.99,4.8,4002
+10265,collector,Ford Mustang,169.99,4.7,1471
+10266,collector,NASA Apollo 11 Lunar Lander,99.99,4.8,1087
+10270,collector,Bookshop,199.99,4.3,2504
+10273,collector,Haunted House,299.99,4.5,3231
+10274,collector,Ghostbusters™ ECTO-1,239.99,4.6,2352
+10276,collector,Colosseum,549.99,4.5,9036
+10278,collector,Police Station,199.99,NA,2923
+10280,collector,Flower Bouquet,59.99,4.7,756
+10281,collector,Bonsai Tree,49.99,NA,878
+10283,collector,NASA Space Shuttle Discovery,199.99,4.7,2354
+10284,collector,Camp Nou – FC Barcelona,349.99,4.2,5509
+10289,collector,Bird of Paradise,99.99,4.6,1173
+10290,collector,Pickup Truck,129.99,4.2,1677
+10291,collector,Queer Eye – The Fab 5 Loft,99.99,4.1,974
+10292,collector,The Friends Apartments,179.99,4.7,2048
+10293,collector,Santa’s Visit,99.99,4.7,1445
+10294,collector,LEGO® Titanic,679.99,4.7,9090
+10295,collector,Porsche 911,169.99,4.5,1458
+10297,collector,Boutique Hotel,229.99,4.7,3066
+10298,collector,Vespa 125,99.99,4.1,1107
+10299,collector,Real Madrid – Santiago Bernabéu Stadium,399.99,4.9,5876
+10300,collector,Back to the Future Time Machine,199.99,4.5,1872
+10302,collector,Optimus Prime,179.99,NA,1508
+10303,collector,Loop Coaster,399.99,3.7,3756
+10304,collector,Chevrolet Camaro Z28,169.99,4.3,1456
+10305,collector,Lion Knights' Castle,399.99,NA,4514
+10306,collector,Atari® 2600,239.99,4.6,2532
+10307,collector,Eiffel tower,629.99,4.3,10001
+10308,collector,Holiday Main Street,99.99,NA,1514
+10309,collector,Succulents,49.99,4.7,771
+10311,collector,Orchid,49.99,4.8,608
+10312,collector,Jazz Club,229.99,4.1,2899
+10313,collector,Wildflower Bouquet,59.99,NA,939
+10314,collector,Dried Flower Centerpiece,49.99,4.8,812
+10317,collector,Land Rover Classic Defender 90,239.99,4.4,2336
+10411,basic,Learn About Chinese Culture,69.99,4.8,124
+10497,collector,Galaxy Explorer,99.99,4.8,1254
+10692,basic,LEGO® Creative Bricks,16.99,4.1,221
+10696,basic,LEGO® Medium Creative Brick Box,34.99,NA,484
+10698,basic,LEGO® Large Creative Brick Box,59.99,4.8,790
+10713,basic,Creative Suitcase,19.99,NA,213
+10872,basic,Train Bridge and Tracks,24.99,3.7,26
+10874,basic,Steam Train,64.99,4.2,59
+10875,basic,Cargo Train,129.99,4.6,105
+10882,basic,Train Tracks,19.99,NA,23
+10909,basic,Heart Box,19.99,NA,80
+10913,basic,Brick Box,29.99,4.8,65
+10914,basic,Deluxe Brick Box,49.99,NA,85
+10930,basic,Bulldozer,9.99,4.8,10
+10931,basic,Truck & Tracked Excavator,19.99,4.1,20
+10935,basic,Alphabet Town,49.99,4.9,87
+10938,basic,Dinosaur Nursery,19.99,4.9,27
+10941,basic,Mickey & Minnie Birthday Train,29.99,NA,22
+10944,basic,Space Shuttle Mission,19.99,4.7,23
+10945,basic,Garbage Truck and Recycling,19.99,4.8,19
+10948,basic,Parking Garage and Car Wash,99.99,4.9,112
+10949,basic,Farm Animal Care,9.99,NA,11
+10954,basic,Number Train - Learn To Count,19.99,4.9,23
+10955,basic,Animal Train,19.99,4.9,15
+10956,basic,Amusement Park,109.99,4.9,95
+10959,basic,Police Station & Helicopter,49.99,NA,40
+10963,basic,Spider-Man & Friends: Funfair Adventure,59.99,NA,41
+10964,basic,Bath Time Fun: Floating Red Panda,9.99,NA,5
+10965,basic,Bath Time Fun: Floating Animal Train,19.99,4.6,14
+10966,basic,Bath Time Fun: Floating Animal Island,44.99,4.8,20
+10967,basic,Police Motorcycle,9.99,4.9,5
+10968,basic,Doctor Visit,19.99,4.9,34
+10969,basic,Fire Truck,29.99,4.9,21
+10970,basic,Fire Station & Helicopter,89.99,4.8,117
+10971,basic,Wild Animals of Africa,9.99,3,10
+10972,basic,Wild Animals of the Ocean,19.99,4.9,32
+10973,basic,Wild Animals of South America,54.99,4.9,71
+10974,basic,Wild Animals of Asia,99.99,NA,116
+10975,basic,Wild Animals of the World,129.99,4.8,141
+10976,basic,Santa's Gingerbread House,34.99,4,50
+10977,basic,My First Puppy & Kitten With Sounds,44.99,NA,22
+10978,basic,Creative Building Time,44.99,4.8,120
+10979,basic,Wild Animals of Europe,69.99,NA,85
+10980,basic,LEGO® DUPLO® Green Building Plate,14.99,5,1
+10981,basic,Growing Carrot,9.99,NA,11
+10982,basic,Fruit and Vegetable Tractor,19.99,4.6,19
+10983,basic,Organic Market,29.99,NA,40
+10984,basic,Organic Garden,44.99,4.7,43
+10985,basic,Wind Turbine and Electric Car,9.99,NA,16
+10986,basic,Family House on Wheels,19.99,4.8,31
+10990,basic,Construction Site,64.99,4.8,61
+10993,basic,3in1 Tree House,89.99,NA,126
+11013,basic,Creative Transparent Bricks,29.99,4.4,500
+11014,basic,Bricks and Wheels,39.99,4.8,653
+11015,basic,Around the World,49.99,4.9,950
+11017,basic,Creative Monsters,9.99,4.9,140
+11018,basic,Creative Ocean Fun,19.99,4.9,333
+11019,basic,Bricks and Functions,29.99,4.9,500
+11020,basic,Build Together,99.99,4.8,1601
+11021,basic,90 Years of Play,49.99,4.9,1100
+11022,basic,Space Mission,69.99,4,1700
+11024,basic,Gray Baseplate,14.99,4.5,1
+11025,basic,Blue Baseplate,7.99,NA,1
+11026,basic,White Baseplate,7.99,4.3,1
+11027,basic,Creative Neon Fun,19.99,4.9,333
+11028,basic,Creative Pastel Fun,19.99,4.8,333
+11029,basic,Creative Party Box,49.99,5,900
+11030,basic,Lots of Bricks,59.99,4.9,1000
+11031,basic,Creative Monkey Fun,9.99,5,135
+11033,basic,Creative Fantasy Universe,89.99,NA,1800
+21028,collector,New York City,59.99,4.3,598
+21034,collector,London,39.99,4.6,468
+21042,collector,Statue of Liberty,119.99,4.6,1685
+21044,collector,Paris,49.99,4.4,649
+21054,collector,The White House,99.99,4.7,1483
+21056,collector,Taj Mahal,119.99,4.7,2022
+21057,collector,Singapore,59.99,4.4,827
+21058,collector,Great Pyramid of Giza,129.99,NA,1476
+21318,collector,Tree House,249.99,4.7,3036
+21319,collector,Central Perk,59.99,NA,1070
+21321,collector,International Space Station,69.99,4.5,864
+21323,collector,Grand Piano,399.99,4.4,3662
+21325,collector,Medieval Blacksmith,179.99,NA,2164
+21326,collector,Winnie the Pooh,99.99,NA,1265
+21327,collector,Typewriter,249.99,4.4,2079
+21328,collector,Seinfeld,79.99,4.8,1326
+21329,collector,LEGO® Ideas Fender® Stratocaster™,119.99,4.4,1074
+21330,collector,LEGO® Ideas Home Alone,299.99,4.8,3955
+21331,collector,Sonic the Hedgehog™ – Green Hill Zone,79.99,4.6,1125
+21332,collector,The Globe,229.99,4.5,2585
+21333,collector,Vincent van Gogh - The Starry Night,169.99,4.8,2316
+21334,collector,Jazz Quartet,99.99,4.7,1606
+21335,collector,Motorized Lighthouse,299.99,4.4,2065
+21336,collector,The Office,119.99,4.5,1164
+21337,collector,Table Football,249.99,3.6,2339
+21338,collector,A-Frame Cabin,179.99,4.8,2082
+21339,collector,BTS Dynamite,99.99,4.6,749
+21340,collector,Tales of the Space Age,49.99,NA,688
+31203,collector,World Map,249.99,4.4,11695
+31205,collector,Jim Lee Batman™ Collection,119.99,4.8,4167
+31206,collector,The Rolling Stones,149.99,3.5,1998
+31207,collector,Floral Art,79.99,4.4,2870
+31208,collector,Hokusai – The Great Wave,99.99,4.7,1810
+40220,collector,LEGO® London Bus,9.99,4.8,118
+40269,basic,DUPLO Photo Frame,5.99,5,9
+40518,collector,High-Speed Train,19.99,NA,284
+45025,basic,Coding Express,239.95,3.5,234
+92176,collector,LEGO® NASA Apollo Saturn V,119.99,4.8,1969
+5006495,basic,Backpack - Monkey,39.99,NA,NA
+5006498,basic,Backpack - Panda,39.99,NA,NA
+5007067,collector,LEGO® IDEAS Minifigure Space Mission Puzzle,17.99,5,NA
+5007068,collector,"Ice Cream Dream 1,000-Piece Puzzle",17.99,NA,NA
+5007212,basic,How to Build LEGO® Cars,14.99,NA,NA
+5007213,basic,How to Build LEGO® Houses,14.99,4,NA
